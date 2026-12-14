@@ -8,7 +8,7 @@
 - A block lasts a duration or a number of episodes. A level can repeat until the participant wins it, play can rewind a few seconds after a loss, and each episode can end on its outcome ([Curriculum format](../reference/curriculum.md)).
 - A pause menu (reset, forfeit, resume) and a hint, each opened by holding a control down so that neither happens by accident. A status strip with the time left and the score.
 - Instructions with images of the controller and what each control does.
-- A run can stop at a given duration, resume where the participant's previous run stopped (mid-episode included), or loop the curriculum until its duration ends.
+- A run can stop at a given duration, resume where the participant's previous run stopped (mid-episode included), or loop the curriculum until its duration ends. A block can end each run after a number of its episodes and go on in the next run. A game can carry something from one episode to the next, as a staircase carries its level, and a resumed run brings it back.
 - Seeds derived from each run's name, or pinned in the curriculum so that every participant and every agent plays the same episodes.
 - The speed of each block reported against the game's own rate.
 
@@ -44,7 +44,7 @@
 - One folder per run, BIDS-style, never overwritten: a run played again goes beside the first, with the same seeds ([Output](../data/output.md)).
 - A manifest with the full configuration, the versions and the machine; the run's log; and one log per block with its frames and sound. A crash loses at most a second.
 - Savestates, and bit-exact [replay](../data/replay.md) of any block.
-- A behavioural BIDS dataset and a readable timeline of each run ([From the logs to BIDS](../data/parse-logs.md)).
+- A behavioural BIDS dataset and a readable timeline of each run ([From the logs to BIDS](../data/parse-logs.md)), each block's row pointing to its recorded frames and sound.
 
 ## Sessions
 
